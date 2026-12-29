@@ -1,0 +1,16 @@
+.env
+.local/
+resources/
+.cache/
+**/target/
+**/node_modules/
+**/dist/
+**/test-results/
+**/playwright-report/
+*.log
+.DS_Store
+**/__pycache__/
+*.pyc
+*.tsbuildinfo
+frontend/public/pdfjs/
+

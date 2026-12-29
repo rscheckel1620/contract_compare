@@ -1,0 +1,6 @@
+FROM python:3.12-slim
+COPY requirements.maintenance.txt /ops/requirements.maintenance.txt
+RUN pip install --no-cache-dir -r /ops/requirements.maintenance.txt
+WORKDIR /ops
+COPY deletions.py /ops/deletions.py
+ENTRYPOINT ["python", "/ops/deletions.py"]

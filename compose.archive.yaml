@@ -1,0 +1,41 @@
+name: contract-compare-archive
+services:
+  backup:
+    image: python:3.12-slim
+    network_mode: none
+    mem_limit: 512m
+    command: ['python', '/ops/volume_archive.py', 'backup']
+    volumes:
+      - ./ops/volume_archive.py:/ops/volume_archive.py:ro
+      - ./.env:/config/deployment.env:ro
+      - ${BACKUP_DIRECTORY:-./.local/backups/latest}:/backup
+      - source-mysql:/volumes/mysql-data:ro
+      - source-object:/volumes/object-data:ro
+      - source-scanner:/volumes/scanner-data:ro
+  restore:
+    image: python:3.12-slim
+    network_mode: none
+    mem_limit: 512m
+    command: ['python', '/ops/volume_archive.py', 'restore']
+    volumes:
+      - ./ops/volume_archive.py:/ops/volume_archive.py:ro
+      - ${BACKUP_DIRECTORY:-./.local/backups/latest}:/backup:ro
+      - target-mysql:/volumes/mysql-data
+      - target-object:/volumes/object-data
+      - target-scanner:/volumes/scanner-data
+volumes:
+  source-mysql:
+    external: true
+    name: ${BACKUP_SOURCE_PROJECT:-contract-compare}_mysql-data
+  source-object:
+    external: true
+    name: ${BACKUP_SOURCE_PROJECT:-contract-compare}_object-data
+  source-scanner:
+    external: true
+    name: ${BACKUP_SOURCE_PROJECT:-contract-compare}_scanner-data
+  target-mysql:
+    name: ${RESTORE_PROJECT:-contract-compare-restore}_mysql-data
+  target-object:
+    name: ${RESTORE_PROJECT:-contract-compare-restore}_object-data
+  target-scanner:
+    name: ${RESTORE_PROJECT:-contract-compare-restore}_scanner-data

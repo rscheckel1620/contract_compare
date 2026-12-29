@@ -1,0 +1,153 @@
+{
+  "ecosystem": "python",
+  "scope": "installed maintenance Python environment",
+  "automatedMetadataOnly": true,
+  "packages": [
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "declaredLicense": "MIT-0",
+      "classifiers": [
+        "Programming Language :: Python",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
+        "Programming Language :: Python :: 3.15",
+        "Programming Language :: Python :: Free Threading :: 2 - Beta",
+        "Programming Language :: Python :: Implementation :: CPython"
+      ],
+      "projectUrls": [
+        "Documentation, https://cffi.readthedocs.io/",
+        "Changelog, https://cffi.readthedocs.io/en/latest/whatsnew.html",
+        "Download, https://github.com/python-cffi/cffi/releases",
+        "Contact, https://groups.google.com/forum/#!forum/python-cffi",
+        "Source Code, https://github.com/python-cffi/cffi",
+        "Issue Tracker, https://github.com/python-cffi/cffi/issues"
+      ],
+      "notices": [
+        "notices/cffi-2.1.1/cffi-2.1.1.dist-info_licenses_LICENSE"
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "name": "cryptography",
+      "version": "46.0.5",
+      "declaredLicense": "Apache-2.0 OR BSD-3-Clause",
+      "classifiers": [
+        "Development Status :: 5 - Production/Stable",
+        "Intended Audience :: Developers",
+        "Natural Language :: English",
+        "Operating System :: MacOS :: MacOS X",
+        "Operating System :: POSIX",
+        "Operating System :: POSIX :: BSD",
+        "Operating System :: POSIX :: Linux",
+        "Operating System :: Microsoft :: Windows",
+        "Programming Language :: Python",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3 :: Only",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
+        "Programming Language :: Python :: Implementation :: CPython",
+        "Programming Language :: Python :: Implementation :: PyPy",
+        "Programming Language :: Python :: Free Threading :: 3 - Stable",
+        "Topic :: Security :: Cryptography"
+      ],
+      "projectUrls": [
+        "homepage, https://github.com/pyca/cryptography",
+        "documentation, https://cryptography.io/",
+        "source, https://github.com/pyca/cryptography/",
+        "issues, https://github.com/pyca/cryptography/issues",
+        "changelog, https://cryptography.io/en/latest/changelog/"
+      ],
+      "notices": [
+        "notices/cryptography-46.0.5/cryptography-46.0.5.dist-info_licenses_LICENSE",
+        "notices/cryptography-46.0.5/cryptography-46.0.5.dist-info_licenses_LICENSE.APACHE",
+        "notices/cryptography-46.0.5/cryptography-46.0.5.dist-info_licenses_LICENSE.BSD"
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "name": "pip",
+      "version": "25.0.1",
+      "declaredLicense": "MIT",
+      "classifiers": [
+        "Development Status :: 5 - Production/Stable",
+        "Intended Audience :: Developers",
+        "License :: OSI Approved :: MIT License",
+        "Topic :: Software Development :: Build Tools",
+        "Programming Language :: Python",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3 :: Only",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: Implementation :: CPython",
+        "Programming Language :: Python :: Implementation :: PyPy"
+      ],
+      "projectUrls": [
+        "Homepage, https://pip.pypa.io/",
+        "Documentation, https://pip.pypa.io",
+        "Source, https://github.com/pypa/pip",
+        "Changelog, https://pip.pypa.io/en/stable/news/"
+      ],
+      "notices": [
+        "notices/pip-25.0.1/pip-25.0.1.dist-info_LICENSE.txt"
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "name": "pycparser",
+      "version": "3.11",
+      "declaredLicense": "BSD-3-Clause",
+      "classifiers": [
+        "Development Status :: 5 - Production/Stable",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
+        "Programming Language :: Python :: 3.15"
+      ],
+      "projectUrls": [
+        "Homepage, https://github.com/eliben/pycparser"
+      ],
+      "notices": [
+        "notices/pycparser-3.11/pycparser-3.11.dist-info_licenses_LICENSE"
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "name": "PyMySQL",
+      "version": "1.2.3",
+      "declaredLicense": "MIT",
+      "classifiers": [
+        "Development Status :: 5 - Production/Stable",
+        "Programming Language :: Python :: Implementation :: CPython",
+        "Programming Language :: Python :: Implementation :: PyPy",
+        "Intended Audience :: Developers",
+        "Topic :: Database"
+      ],
+      "projectUrls": [
+        "Project, https://github.com/PyMySQL/PyMySQL",
+        "Documentation, https://pymysql.readthedocs.io/",
+        "Changelog, https://github.com/PyMySQL/PyMySQL/blob/main/CHANGELOG.md"
+      ],
+      "notices": [
+        "notices/PyMySQL-1.2.3/pymysql-1.2.3.dist-info_licenses_LICENSE"
+      ],
+      "metadataReviewRequired": false
+    }
+  ]
+}

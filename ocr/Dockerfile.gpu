@@ -1,0 +1,22 @@
+FROM python:3.12-slim
+ARG OCR_MODEL_TIER=medium
+ARG OCR_CUDA_CHANNEL=cu126
+ENV PYTHONUNBUFFERED=1 PIP_DISABLE_PIP_VERSION_CHECK=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 HOME=/tmp \
+    OCR_MODEL_TIER=${OCR_MODEL_TIER} \
+    OCR_DEVICE=gpu:0 \
+    OCR_DET_LIMIT_SIDE_LEN=2048 \
+    OCR_REC_BATCH_SIZE=16
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 libglib2.0-0 libgl1 && rm -rf /var/lib/apt/lists/*
+COPY requirements.gpu.txt ./
+RUN pip install --no-cache-dir \
+    --index-url "https://www.paddlepaddle.org.cn/packages/stable/${OCR_CUDA_CHANNEL}/" \
+    --extra-index-url https://pypi.org/simple \
+    paddlepaddle-gpu==3.3.1 \
+ && pip install --no-cache-dir -r requirements.gpu.txt
+COPY download_models.py models.lock.json ./
+RUN python download_models.py && pip freeze > /models/python-lock.txt
+COPY server.py geometry.py .
+USER 10001:10001
+EXPOSE 8090
+CMD ["python", "server.py"]

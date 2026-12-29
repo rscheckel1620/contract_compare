@@ -1,0 +1,7 @@
+node_modules
+dist
+target
+.local
+.env
+ocr/requirements.lock.txt
+frontend/package-lock.json

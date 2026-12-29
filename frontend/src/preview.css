@@ -1,0 +1,84 @@
+.source-button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.source-button:hover {
+  color: #087f78;
+  text-decoration: underline;
+}
+.low-confidence {
+  display: block;
+  color: #9a6700;
+  font-size: 11px;
+  margin-top: 5px;
+}
+.source-text {
+  white-space: pre-wrap;
+  padding: 16px;
+  border: 1px solid #dce5e9;
+  background: #f7fafb;
+  font: inherit;
+}
+.image-preview {
+  position: relative;
+  margin-top: 20px;
+}
+.image-preview img {
+  width: 100%;
+  display: block;
+}
+.image-preview svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.image-preview polygon {
+  fill: #f0b40033;
+  stroke: #d87800;
+  stroke-width: 0.003;
+}
+.pdf-preview {
+  width: 100%;
+  height: 72vh;
+  margin-top: 20px;
+  border: 1px solid #dce5e9;
+}
+.task-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  color: #657a87;
+  margin-bottom: 12px;
+}
+.health-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.health-card {
+  padding: 20px;
+  border: 1px solid #dce5e9;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.configuration-form {
+  max-width: 680px;
+  margin-top: 24px;
+}
+.oidc-login {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  margin-top: 16px;
+  border: 1px solid #cbdde1;
+  border-radius: 6px;
+  color: #087f78;
+}

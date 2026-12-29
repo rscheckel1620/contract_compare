@@ -1,0 +1,6 @@
+# Use after building frontend/dist locally; all API code still builds and tests in JDK 21.
+services:
+  gateway:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.prebuilt

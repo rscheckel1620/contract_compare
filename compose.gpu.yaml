@@ -1,0 +1,38 @@
+# NVIDIA GPU + PP-OCRv6 Medium（服务端最高精度规格）部署覆写配置
+# 前置条件：宿主机已安装 NVIDIA 驱动与 NVIDIA Container Toolkit
+# 用法：
+#   bash deploy.sh --gpu
+# 或：
+#   docker compose -f compose.yaml -f compose.gpu.yaml up -d --build --wait
+#
+# 可通过环境变量调整：
+#   OCR_MODEL_TIER=medium        # 默认 medium（即 PP-OCRv6 服务端旗舰版，兼容别名 server / max）
+#   OCR_CUDA_CHANNEL=cu126       # 可选 cu126（默认，CUDA 12.x）、cu118（CUDA 11.8）、cu129（Blackwell）
+#   OCR_DEVICE=gpu:0             # 可选 gpu:0、gpu:1 或 auto（无 GPU 时自动回退 CPU）
+#   OCR_GPU_COUNT=all            # 分配 GPU 数量（默认 all，兼容原生 Linux 与 WSL2 / Docker Desktop GPU 直通；多卡宿主机可指定 1 或改用 OCR_DEVICE=gpu:0）
+#   OCR_DET_LIMIT_SIDE_LEN=2048  # GPU 检测最长边分辨率
+#   OCR_REC_BATCH_SIZE=16        # GPU 识别批大小
+
+services:
+  ocr:
+    image: contract-compare/ocr-gpu:0.1.0
+    build:
+      context: ./ocr
+      dockerfile: Dockerfile.gpu
+      args:
+        OCR_MODEL_TIER: ${OCR_MODEL_TIER:-medium}
+        OCR_CUDA_CHANNEL: ${OCR_CUDA_CHANNEL:-cu126}
+    environment:
+      OCR_DEVICE: ${OCR_DEVICE:-gpu:0}
+      OCR_MODEL_TIER: ${OCR_MODEL_TIER:-medium}
+      OCR_DET_LIMIT_SIDE_LEN: ${OCR_DET_LIMIT_SIDE_LEN:-2048}
+      OCR_REC_BATCH_SIZE: ${OCR_REC_BATCH_SIZE:-16}
+    mem_limit: 4096m
+    pids_limit: 256
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: ${OCR_GPU_COUNT:-all}
+              capabilities: [gpu]

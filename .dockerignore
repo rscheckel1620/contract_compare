@@ -1,0 +1,10 @@
+.git
+.env
+.local
+resources
+.cache
+**/node_modules
+**/target
+**/dist
+**/test-results
+

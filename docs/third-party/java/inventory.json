@@ -1,0 +1,3150 @@
+{
+  "ecosystem": "java",
+  "scope": "packaged Java runtime",
+  "automatedMetadataOnly": true,
+  "packages": [
+    {
+      "archive": "HdrHistogram-2.2.2.jar",
+      "sha256": "22d1d4316c4ec13a68b559e98c8256d69071593731da96136640f864fa14fad8",
+      "notices": [
+        "notices/HdrHistogram-2.2.2.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Public Domain, per Creative Commons CC0",
+          "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "name": "BSD-2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "HdrHistogram",
+          "groupId": "org.hdrhistogram",
+          "version": "2.2.2"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "HikariCP-7.0.2.jar",
+      "sha256": "f1e612fa27345be3107a85431e8a8aeb205c15364ab2f2d411e40a9d7bb08095",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "com.zaxxer",
+          "artifactId": "HikariCP",
+          "version": "7.0.2"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "SparseBitSet-1.3.jar",
+      "sha256": "f76b85adb0c00721ae267b7cfde4da7f71d3121cc2160c9fc00c0c89f8c53c8a",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "SparseBitSet",
+          "groupId": "com.zaxxer",
+          "version": "1.3"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "accessors-smart-2.6.0.jar",
+      "sha256": "222c9f547bb20a99fc486403a398352d1306fb671b38abd7ecab6401df170e61",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "net.minidev",
+          "artifactId": "accessors-smart",
+          "version": "2.6.0"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "annotations-2.55.15.jar",
+      "sha256": "25aa887d492146e78e29f3681fd5ef0fed5f6f1e7200c562790b0dc0dcbc6783",
+      "notices": [
+        "notices/annotations-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/annotations-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "annotations",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/annotations-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "apache5-client-2.55.15.jar",
+      "sha256": "e4c6a0f20a6510faa84492570830c5b3bdf49f3ab0719c26875a1c2670a8c7f1",
+      "notices": [
+        "notices/apache5-client-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/apache5-client-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "apache5-client",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/apache5-client-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "arns-2.55.15.jar",
+      "sha256": "304d8d4378ebad98a444a9b8b2e9b87ac8f9738d402c9c5f870d8a5736053926",
+      "notices": [
+        "notices/arns-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/arns-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "arns",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/arns-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "asm-9.7.1.jar",
+      "sha256": "8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "BSD-3-Clause",
+          "url": "https://asm.ow2.io/license.html"
+        }
+      ],
+      "licensePom": "notices/asm-9.7.1.jar/asm-9.7.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "auth-2.55.15.jar",
+      "sha256": "4a4fb09766a7df9c8b99bb84d09eb665549d270dc4e80bb97c0279c069f8d365",
+      "notices": [
+        "notices/auth-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/auth-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "auth",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/auth-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "aws-core-2.55.15.jar",
+      "sha256": "edb7dcd17d784f5665feab16696a173f1c7b3ce0de284092dae4d0f85a67a98a",
+      "notices": [
+        "notices/aws-core-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/aws-core-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "aws-core",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/aws-core-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "aws-query-protocol-2.55.15.jar",
+      "sha256": "218f67407e3a12be73936143e53320d99b4aabf0a4ef7385b2d2eba29ec441f0",
+      "notices": [
+        "notices/aws-query-protocol-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/aws-query-protocol-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "aws-query-protocol",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/aws-query-protocol-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "aws-xml-protocol-2.55.15.jar",
+      "sha256": "5f74eadca3cfd7b8d99d5e5a80cf2d017b29bb2cf26da62c0f9e05e0e93cfb6e",
+      "notices": [
+        "notices/aws-xml-protocol-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/aws-xml-protocol-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "aws-xml-protocol",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/aws-xml-protocol-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "checksums-2.55.15.jar",
+      "sha256": "1474ba361ba177eb5ba1cbd4702184a0c0bc1aa54ad22c010cf27fe9226127ef",
+      "notices": [
+        "notices/checksums-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/checksums-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "checksums",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/checksums-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "checksums-spi-2.55.15.jar",
+      "sha256": "988b3f52031c92a52758bf06f84020341e2ed2d107890351bbe4211eaa849c89",
+      "notices": [
+        "notices/checksums-spi-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/checksums-spi-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "checksums-spi",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/checksums-spi-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "classmate-1.7.3.jar",
+      "sha256": "75fbda45456f123fb6e2028a6189442d8d0730b357adce4c0a6d7e789f70669b",
+      "notices": [
+        "notices/classmate-1.7.3.jar/META-INF_LICENSE",
+        "notices/classmate-1.7.3.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "1.7.3",
+          "groupId": "com.fasterxml",
+          "artifactId": "classmate"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "commons-codec-1.21.0.jar",
+      "sha256": "4da851cb6abfb98bfe9eb77c5e5fc47f5414fa28b94e21b7fd9a646705dc167f",
+      "notices": [
+        "notices/commons-codec-1.21.0.jar/META-INF_LICENSE.txt",
+        "notices/commons-codec-1.21.0.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "commons-codec",
+          "groupId": "commons-codec",
+          "version": "1.21.0"
+        }
+      ],
+      "licensePom": "notices/commons-codec-1.21.0.jar/apache-37.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "commons-collections4-4.5.0.jar",
+      "sha256": "00f93263c267be201b8ae521b44a7137271b16688435340bf629db1bac0a5845",
+      "notices": [
+        "notices/commons-collections4-4.5.0.jar/META-INF_LICENSE.txt",
+        "notices/commons-collections4-4.5.0.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "commons-collections4",
+          "groupId": "org.apache.commons",
+          "version": "4.5.0"
+        }
+      ],
+      "licensePom": "notices/commons-collections4-4.5.0.jar/apache-33.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "commons-compress-1.28.0.jar",
+      "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca",
+      "notices": [
+        "notices/commons-compress-1.28.0.jar/META-INF_LICENSE.txt",
+        "notices/commons-compress-1.28.0.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "commons-compress",
+          "groupId": "org.apache.commons",
+          "version": "1.28.0"
+        }
+      ],
+      "licensePom": "notices/commons-compress-1.28.0.jar/apache-35.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "commons-io-2.21.0.jar",
+      "sha256": "7d643a2afea8b058b762aa6fb90e5b256f6c729739f8b3784c3370ddc609e88d",
+      "notices": [
+        "notices/commons-io-2.21.0.jar/META-INF_LICENSE.txt",
+        "notices/commons-io-2.21.0.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "commons-io",
+          "groupId": "commons-io",
+          "version": "2.21.0"
+        }
+      ],
+      "licensePom": "notices/commons-io-2.21.0.jar/apache-35.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "commons-lang3-3.20.0.jar",
+      "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4",
+      "notices": [
+        "notices/commons-lang3-3.20.0.jar/META-INF_LICENSE.txt",
+        "notices/commons-lang3-3.20.0.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "commons-lang3",
+          "groupId": "org.apache.commons",
+          "version": "3.20.0"
+        }
+      ],
+      "licensePom": "notices/commons-lang3-3.20.0.jar/apache-35.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "commons-logging-1.3.6.jar",
+      "sha256": "f8ead8943401081dea0aa824b5b1ba40a0e4ed297a572a0f02258150a0b62357",
+      "notices": [
+        "notices/commons-logging-1.3.6.jar/META-INF_LICENSE.txt",
+        "notices/commons-logging-1.3.6.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "commons-logging",
+          "groupId": "commons-logging",
+          "version": "1.3.6"
+        }
+      ],
+      "licensePom": "notices/commons-logging-1.3.6.jar/apache-37.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "commons-math3-3.6.1.jar",
+      "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308",
+      "notices": [
+        "notices/commons-math3-3.6.1.jar/META-INF_LICENSE.txt",
+        "notices/commons-math3-3.6.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "3.6.1",
+          "groupId": "org.apache.commons",
+          "artifactId": "commons-math3"
+        }
+      ],
+      "licensePom": "notices/commons-math3-3.6.1.jar/apache-16.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "content-type-2.3.jar",
+      "sha256": "60349793e006fba96b532cb0c21e10e969fe0db8d87f91c3b9eaf82ba2998895",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "content-type",
+          "groupId": "com.nimbusds",
+          "version": "2.3"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "crt-core-2.55.15.jar",
+      "sha256": "61a1508ead541355be48b24078db170d92375028aa0fe1acf448b76c16c370bf",
+      "notices": [
+        "notices/crt-core-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/crt-core-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "crt-core",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/crt-core-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "curvesapi-1.08.jar",
+      "sha256": "ad95b08b8bbf9d7d17e5e00814898fa23324f32bc5b62f1a37801e6a56ce0079",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "BSD License",
+          "url": "http://opensource.org/licenses/BSD-3-Clause"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "com.github.virtuald",
+          "artifactId": "curvesapi",
+          "version": "1.08"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "endpoints-spi-2.55.15.jar",
+      "sha256": "50784b8a58d7eb6c686a0e6ace85b96015222cfc14ee3300ecdd53ad8d747470",
+      "notices": [
+        "notices/endpoints-spi-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/endpoints-spi-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "endpoints-spi",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/endpoints-spi-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "eventstream-1.0.1.jar",
+      "sha256": "0c37d8e696117f02c302191b8110b0d0eb20fa412fce34c3a269ec73c16ce822",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "software.amazon.eventstream",
+          "artifactId": "eventstream",
+          "version": "1.0.1"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "flyway-core-12.4.0.jar",
+      "sha256": "c3f93df1f3e0c9d14652adb5ade97401f2ede503859ac693c2af5c06e2797799",
+      "notices": [
+        "notices/flyway-core-12.4.0.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://github.com/flyway/flyway/blob/main/README.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "flyway-core",
+          "groupId": "org.flywaydb",
+          "version": "12.4.0"
+        }
+      ],
+      "licensePom": "notices/flyway-core-12.4.0.jar/flyway-parent-12.4.0.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "flyway-mysql-12.4.0.jar",
+      "sha256": "de0eac641b3d0104e4ebe3d6340fb25f49cbd154a636b4d2d13b98115f60b055",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://github.com/flyway/flyway/blob/main/README.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "flyway-mysql",
+          "groupId": "org.flywaydb",
+          "version": "12.4.0"
+        }
+      ],
+      "licensePom": "notices/flyway-mysql-12.4.0.jar/flyway-parent-12.4.0.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "fontbox-3.0.8.jar",
+      "sha256": "a1915c24e3edbe0ecec93896dfbf6d41427810b663ade97bd4e8bae86ec3fdab",
+      "notices": [
+        "notices/fontbox-3.0.8.jar/META-INF_LICENSE",
+        "notices/fontbox-3.0.8.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "3.0.8",
+          "groupId": "org.apache.pdfbox",
+          "artifactId": "fontbox"
+        }
+      ],
+      "licensePom": "notices/fontbox-3.0.8.jar/apache-39.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "hibernate-validator-9.1.3.Final.jar",
+      "sha256": "0497ebbe23fafe4180b74bd0b96a67eee8556552decc4d3c120c1dc737a2b5fb",
+      "notices": [
+        "notices/hibernate-validator-9.1.3.Final.jar/META-INF_license.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "hibernate-validator",
+          "groupId": "org.hibernate.validator",
+          "version": "9.1.3.Final"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "http-auth-2.55.15.jar",
+      "sha256": "6e460abf1c7fa98f4337aea8f4d985fed44bbaad252d04c3a7c5c4eb5bfe9f55",
+      "notices": [
+        "notices/http-auth-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/http-auth-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "http-auth",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/http-auth-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "http-auth-aws-2.55.15.jar",
+      "sha256": "934179d12bb84a87403d9116f3478157dfc6fccdcd1259e3767352dc0cec8e4b",
+      "notices": [
+        "notices/http-auth-aws-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/http-auth-aws-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "http-auth-aws",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/http-auth-aws-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "http-auth-aws-eventstream-2.55.15.jar",
+      "sha256": "02526ee10424a42266690bcd3b80bcea84eb68df879a1238cfa88baa74700a16",
+      "notices": [
+        "notices/http-auth-aws-eventstream-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/http-auth-aws-eventstream-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "http-auth-aws-eventstream",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/http-auth-aws-eventstream-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "http-auth-spi-2.55.15.jar",
+      "sha256": "2430f7606d5d06f4307970fbf70614244b4565126140c73a04741e9054342f11",
+      "notices": [
+        "notices/http-auth-spi-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/http-auth-spi-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "http-auth-spi",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/http-auth-spi-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "http-client-spi-2.55.15.jar",
+      "sha256": "cfc237ee864cce774b21119260c5472d5efcd4f00ae7da8a6a4f93b7f6c4b1b0",
+      "notices": [
+        "notices/http-client-spi-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/http-client-spi-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "http-client-spi",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/http-client-spi-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "httpclient5-5.6.4.jar",
+      "sha256": "bdef5f8841145cd76c4c605ff301bc840eea0d5292332b7b892a93316c0d8ee1",
+      "notices": [
+        "notices/httpclient5-5.6.4.jar/META-INF_LICENSE",
+        "notices/httpclient5-5.6.4.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "httpclient5",
+          "groupId": "org.apache.httpcomponents.client5",
+          "version": "5.6.4"
+        }
+      ],
+      "licensePom": "notices/httpclient5-5.6.4.jar/apache-27.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "httpcore5-5.4.3.jar",
+      "sha256": "18bfbbabb478dfb67f31aeaf428c387f3c3df654582e1309f708ee1f3086830a",
+      "notices": [
+        "notices/httpcore5-5.4.3.jar/META-INF_LICENSE",
+        "notices/httpcore5-5.4.3.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "httpcore5",
+          "groupId": "org.apache.httpcomponents.core5",
+          "version": "5.4.3"
+        }
+      ],
+      "licensePom": "notices/httpcore5-5.4.3.jar/apache-27.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "httpcore5-h2-5.4.3.jar",
+      "sha256": "c7db7026b8e2dea39132b04a6069f6671e2858309b20a146ec5c7dd6ed73a0b6",
+      "notices": [
+        "notices/httpcore5-h2-5.4.3.jar/META-INF_LICENSE",
+        "notices/httpcore5-h2-5.4.3.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "httpcore5-h2",
+          "groupId": "org.apache.httpcomponents.core5",
+          "version": "5.4.3"
+        }
+      ],
+      "licensePom": "notices/httpcore5-h2-5.4.3.jar/apache-27.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "identity-spi-2.55.15.jar",
+      "sha256": "ae4f308c858e5da7fe356c9f79b2ca4370ed7753c7d0c7cbb1d9ba48cf1b9b85",
+      "notices": [
+        "notices/identity-spi-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/identity-spi-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "identity-spi",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/identity-spi-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jackson-annotations-2.21.jar",
+      "sha256": "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b",
+      "notices": [
+        "notices/jackson-annotations-2.21.jar/META-INF_LICENSE",
+        "notices/jackson-annotations-2.21.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jackson-annotations",
+          "groupId": "com.fasterxml.jackson.core",
+          "version": "2.21"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jackson-core-2.21.5.jar",
+      "sha256": "b64b5874162b503a0e58a8f7758266e8dd9f91bf49e3a59ae0b5f47589a231b7",
+      "notices": [
+        "notices/jackson-core-2.21.5.jar/META-INF_LICENSE",
+        "notices/jackson-core-2.21.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jackson-core",
+          "groupId": "com.fasterxml.jackson.core",
+          "version": "2.21.5"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jackson-core-3.1.5.jar",
+      "sha256": "9431b7fa2673bbb618c11d865fe15e13222fd182a214ff998cb7e56afd8f35d2",
+      "notices": [
+        "notices/jackson-core-3.1.5.jar/META-INF_LICENSE",
+        "notices/jackson-core-3.1.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jackson-core",
+          "groupId": "tools.jackson.core",
+          "version": "3.1.5"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jackson-databind-2.21.5.jar",
+      "sha256": "507418c0fafd38b2b2cfb704521630da613a8e4cc8381195a6f418017883e2c0",
+      "notices": [
+        "notices/jackson-databind-2.21.5.jar/META-INF_LICENSE",
+        "notices/jackson-databind-2.21.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jackson-databind",
+          "groupId": "com.fasterxml.jackson.core",
+          "version": "2.21.5"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jackson-databind-3.1.5.jar",
+      "sha256": "3a2338d996fd3056791df8d335fa9ba8a62a706ed4245ecf81b3e583df37d08a",
+      "notices": [
+        "notices/jackson-databind-3.1.5.jar/META-INF_LICENSE",
+        "notices/jackson-databind-3.1.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jackson-databind",
+          "groupId": "tools.jackson.core",
+          "version": "3.1.5"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jackson-dataformat-yaml-2.21.5.jar",
+      "sha256": "c26143ac5503fd545bd5e9063f45a2499be89971559875e47cc868ef9359d10b",
+      "notices": [
+        "notices/jackson-dataformat-yaml-2.21.5.jar/META-INF_LICENSE",
+        "notices/jackson-dataformat-yaml-2.21.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jackson-dataformat-yaml",
+          "groupId": "com.fasterxml.jackson.dataformat",
+          "version": "2.21.5"
+        }
+      ],
+      "licensePom": "notices/jackson-dataformat-yaml-2.21.5.jar/jackson-dataformats-text-2.21.5.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jackson-datatype-jsr310-2.21.5.jar",
+      "sha256": "e941f9718d16a649614cb06711de06da34722afff9cee0b7725fc5318638304c",
+      "notices": [
+        "notices/jackson-datatype-jsr310-2.21.5.jar/META-INF_LICENSE",
+        "notices/jackson-datatype-jsr310-2.21.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "2.21.5",
+          "groupId": "com.fasterxml.jackson.datatype",
+          "artifactId": "jackson-datatype-jsr310"
+        }
+      ],
+      "licensePom": "notices/jackson-datatype-jsr310-2.21.5.jar/jackson-base-2.21.5.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jakarta.activation-api-2.1.4.jar",
+      "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004",
+      "notices": [
+        "notices/jakarta.activation-api-2.1.4.jar/META-INF_LICENSE.md",
+        "notices/jakarta.activation-api-2.1.4.jar/META-INF_NOTICE.md"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "EDL 1.0",
+          "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jakarta.activation-api",
+          "groupId": "jakarta.activation",
+          "version": "2.1.4"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jakarta.annotation-api-3.0.0.jar",
+      "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2",
+      "notices": [
+        "notices/jakarta.annotation-api-3.0.0.jar/META-INF_LICENSE.md",
+        "notices/jakarta.annotation-api-3.0.0.jar/META-INF_NOTICE.md"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "https://www.eclipse.org/legal/epl-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jakarta.annotation-api",
+          "groupId": "jakarta.annotation",
+          "version": "3.0.0"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jakarta.validation-api-3.1.1.jar",
+      "sha256": "63ce00156388c365f3ac1be71fcfaf114682fc0c452020b5df6e7ec236e142ab",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jakarta.validation-api",
+          "groupId": "jakarta.validation",
+          "version": "3.1.1"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jakarta.xml.bind-api-4.0.5.jar",
+      "sha256": "5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216",
+      "notices": [
+        "notices/jakarta.xml.bind-api-4.0.5.jar/META-INF_LICENSE.md",
+        "notices/jakarta.xml.bind-api-4.0.5.jar/META-INF_NOTICE.md"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Eclipse Distribution License - v 1.0",
+          "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jakarta.xml.bind-api",
+          "groupId": "jakarta.xml.bind",
+          "version": "4.0.5"
+        }
+      ],
+      "licensePom": "notices/jakarta.xml.bind-api-4.0.5.jar/jakarta.xml.bind-api-parent-4.0.5.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "java-diff-utils-4.17.jar",
+      "sha256": "3e3b6e149bf5d091422689ad6fcc22baad503a52b1139a9baf250fb6de633024",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "4.17",
+          "groupId": "io.github.java-diff-utils",
+          "artifactId": "java-diff-utils"
+        }
+      ],
+      "licensePom": "notices/java-diff-utils-4.17.jar/java-diff-utils-parent-4.17.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jboss-logging-3.6.3.Final.jar",
+      "sha256": "7c12ee575508f81e22b1db9334b969d0ec54ef0fd1dcba24eeab1a44235fc366",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "https://repository.jboss.org/licenses/apache-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jboss-logging",
+          "groupId": "org.jboss.logging",
+          "version": "3.6.3.Final"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jcip-annotations-1.0-1.jar",
+      "sha256": "4fccff8382aafc589962c4edb262f6aa595e34f1e11e61057d1c6a96e8fc7323",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "1.0-1",
+          "groupId": "com.github.stephenc.jcip",
+          "artifactId": "jcip-annotations"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "json-smart-2.6.0.jar",
+      "sha256": "1ae4b561458afb540be8ec5c6dbb4f2e715a319a7ae64854998aaf924770d61b",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "net.minidev",
+          "artifactId": "json-smart",
+          "version": "2.6.0"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "json-utils-2.55.15.jar",
+      "sha256": "56e6dd0a6b4ff9097e23a74e55c9d1e313158269d8ae44ed92e634e94a18bf25",
+      "notices": [
+        "notices/json-utils-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/json-utils-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "json-utils",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/json-utils-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jspecify-1.0.1.jar",
+      "sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/jspecify-1.0.1.jar/jspecify-1.0.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "jul-to-slf4j-2.0.18.jar",
+      "sha256": "cbb7d1aaaa9e871eb1a06594abd911bf97027152976edf1edc315be75239204e",
+      "notices": [
+        "notices/jul-to-slf4j-2.0.18.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "jul-to-slf4j",
+          "groupId": "org.slf4j",
+          "version": "2.0.18"
+        }
+      ],
+      "licensePom": "notices/jul-to-slf4j-2.0.18.jar/slf4j-bom-2.0.18.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "lang-tag-1.7.jar",
+      "sha256": "e8c1c594e2425bdbea2d860de55c69b69fc5d59454452449a0f0913c2a5b8a31",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "lang-tag",
+          "groupId": "com.nimbusds",
+          "version": "1.7"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "log4j-api-2.25.5.jar",
+      "sha256": "64777f73ea0b3104c04eb82befbdccc30a425a19e83ad06cb2f93aa303511863",
+      "notices": [
+        "notices/log4j-api-2.25.5.jar/META-INF_LICENSE",
+        "notices/log4j-api-2.25.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "log4j-api",
+          "groupId": "org.apache.logging.log4j",
+          "version": "2.25.5"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "log4j-to-slf4j-2.25.5.jar",
+      "sha256": "b68e8b47342dbc9b35644a14fe2efc0b7bf18da703910cd05ad5501ffe07bba1",
+      "notices": [
+        "notices/log4j-to-slf4j-2.25.5.jar/META-INF_LICENSE",
+        "notices/log4j-to-slf4j-2.25.5.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "log4j-to-slf4j",
+          "groupId": "org.apache.logging.log4j",
+          "version": "2.25.5"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "logback-classic-1.5.38.jar",
+      "sha256": "afb439c61fa287c9e1925523b13baab03617e724406a389d48b61c2c3e46b700",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "EPL-2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "LGPL-2.1-only",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "logback-classic",
+          "groupId": "ch.qos.logback",
+          "version": "1.5.38"
+        }
+      ],
+      "licensePom": "notices/logback-classic-1.5.38.jar/logback-parent-1.5.38.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "logback-core-1.5.38.jar",
+      "sha256": "a855a0fc97b1d06f4efb1c3bba5ebd0eb508d8b58e68e89e4bbc23a85135c883",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "EPL-2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        },
+        {
+          "name": "LGPL-2.1-only",
+          "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "logback-core",
+          "groupId": "ch.qos.logback",
+          "version": "1.5.38"
+        }
+      ],
+      "licensePom": "notices/logback-core-1.5.38.jar/logback-parent-1.5.38.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "metrics-spi-2.55.15.jar",
+      "sha256": "d5fcd202a2f470bf9d23f90e042738c607fe0de81fc9d33563790d80920c3b58",
+      "notices": [
+        "notices/metrics-spi-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/metrics-spi-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "metrics-spi",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/metrics-spi-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "micrometer-commons-1.17.1.jar",
+      "sha256": "f2cee6ef046e72eec8128474c7f58c6217173b45ae373c30de0289f2a56ab0fd",
+      "notices": [
+        "notices/micrometer-commons-1.17.1.jar/META-INF_LICENSE",
+        "notices/micrometer-commons-1.17.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/micrometer-commons-1.17.1.jar/micrometer-commons-1.17.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "micrometer-core-1.17.1.jar",
+      "sha256": "9ca47dfa831409b40253c8dc98c17b9d3e050ebbde4d1543c5521dca2b95ad56",
+      "notices": [
+        "notices/micrometer-core-1.17.1.jar/META-INF_LICENSE",
+        "notices/micrometer-core-1.17.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/micrometer-core-1.17.1.jar/micrometer-core-1.17.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "micrometer-jakarta9-1.17.1.jar",
+      "sha256": "37fbb0a98ba92e185ae7ebe0804fe6c1394bf7fba7573b204fa6fc3998c2e246",
+      "notices": [
+        "notices/micrometer-jakarta9-1.17.1.jar/META-INF_LICENSE",
+        "notices/micrometer-jakarta9-1.17.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/micrometer-jakarta9-1.17.1.jar/micrometer-jakarta9-1.17.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "micrometer-observation-1.17.1.jar",
+      "sha256": "eb34f0cd84a879393ae5c21160fc06385ccdc74f36a4d1e31b199f59acfdaf71",
+      "notices": [
+        "notices/micrometer-observation-1.17.1.jar/META-INF_LICENSE",
+        "notices/micrometer-observation-1.17.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/micrometer-observation-1.17.1.jar/micrometer-observation-1.17.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "mysql-connector-j-9.7.0.jar",
+      "sha256": "0353648eaa1c91e0f4020c959abf756bc866ffd583df22ae6b6f6e0cbd43eb44",
+      "notices": [
+        "notices/mysql-connector-j-9.7.0.jar/LICENSE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The GNU General Public License, v2 with Universal FOSS Exception, v1.0",
+          "url": null
+        }
+      ],
+      "licensePom": "notices/mysql-connector-j-9.7.0.jar/mysql-connector-j-9.7.0.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-buffer-4.2.17.Final.jar",
+      "sha256": "0d249178ec0204b35a6ad3e5ac8a6c2ecb3eb496c6cdae40b8eca4fa3cb6a0c7",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-buffer",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-buffer-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-codec-4.2.17.Final.jar",
+      "sha256": "ac76f972446a2f72818441f746d0e73c58519a4687bf680d2b687d7dc5e28e2e",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "io.netty",
+          "artifactId": "netty-codec",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-codec-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-codec-base-4.2.17.Final.jar",
+      "sha256": "3b92bc3b7d231fa6f4889b2b9281cae6b634428b8121fb1b9b5fccba1543d352",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-codec-base",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-codec-base-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-codec-compression-4.2.17.Final.jar",
+      "sha256": "425b287a1f36986a5c8edd76379a49decdf99d284f3454f3fa607a073bfb2c18",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-codec-compression",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-codec-compression-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-codec-http-4.2.17.Final.jar",
+      "sha256": "a5bde91ac82ab90579df6559c0bd7ea6ae37460e3f18116ab4122194283b3669",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-codec-http",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-codec-http-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-codec-http2-4.2.17.Final.jar",
+      "sha256": "450af97424cf58d2d72ad4d476d9e290f2fdf69fa181c289a6e6dd176bb86a7b",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-codec-http2",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-codec-http2-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-codec-marshalling-4.2.17.Final.jar",
+      "sha256": "ee5ffed638da6b7e2b4567559bd5f78b18f635cdaa4f3b6d23aa27ccf6cb57c2",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-codec-marshalling",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-codec-marshalling-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-codec-protobuf-4.2.17.Final.jar",
+      "sha256": "44b2fcc4bc1d6c01edafe6ae6c8a7de7c3c5bad59697a93b6b879a45a78a5387",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-codec-protobuf",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-codec-protobuf-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-common-4.2.17.Final.jar",
+      "sha256": "502aae2a6680e9bca3558a3fa098f06dc4d87340b8b714e925a6d690871c092a",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-common",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        },
+        {
+          "version": "4.0.6",
+          "groupId": "org.jctools",
+          "artifactId": "jctools-core"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-handler-4.2.17.Final.jar",
+      "sha256": "4df11c7520b556c5e2c84b939182699d48fcbb09e97a6bb5e1c0b6835227d126",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-handler",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-handler-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-nio-client-2.55.15.jar",
+      "sha256": "2a7ee66924f0e28d5e00e3afa8f0302d8bc5165f1c5924404996f946b9bad914",
+      "notices": [
+        "notices/netty-nio-client-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/netty-nio-client-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-nio-client",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/netty-nio-client-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-resolver-4.2.17.Final.jar",
+      "sha256": "7a4b599b9c0c29a505d3b7311f142df883fb27d0f67495a7cbaf533b0e456623",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-resolver",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-resolver-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-transport-4.2.17.Final.jar",
+      "sha256": "d2409ce3a735cbab4188d0ea5d82abed823a6a07a8389f49af4a9e1243a562bc",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-transport",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-transport-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-transport-classes-epoll-4.2.17.Final.jar",
+      "sha256": "4e21d8a2e3429d9de967a716d58119f57585786bd2f7213bf5b27770425269de",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-transport-classes-epoll",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-transport-classes-epoll-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "netty-transport-native-unix-common-4.2.17.Final.jar",
+      "sha256": "e01aa467b9104de54a57c08c290f70b22e53ec97cf5583c87c112170ef5832cc",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "netty-transport-native-unix-common",
+          "groupId": "io.netty",
+          "version": "4.2.17.Final"
+        }
+      ],
+      "licensePom": "notices/netty-transport-native-unix-common-4.2.17.Final.jar/netty-parent-4.2.17.Final.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "nimbus-jose-jwt-10.9.1.jar",
+      "sha256": "33152ea83ec50d22706fdaf3b07acbcd716f9a68edcabdd7c4d02843cbdcdcf6",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        },
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        },
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "nimbus-jose-jwt",
+          "groupId": "com.nimbusds",
+          "version": "10.9.1"
+        },
+        {
+          "version": "1.0-1",
+          "groupId": "com.github.stephenc.jcip",
+          "artifactId": "jcip-annotations"
+        },
+        {
+          "artifactId": "gson",
+          "groupId": "com.google.code.gson",
+          "version": "2.13.1"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "oauth2-oidc-sdk-11.38.2.jar",
+      "sha256": "30e63220c15bd93006c557bd0d614bb57a5f00232188693577c222383ea4bbe7",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.html"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "oauth2-oidc-sdk",
+          "groupId": "com.nimbusds",
+          "version": "11.38.2"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "pdfbox-3.0.8.jar",
+      "sha256": "97647cfbde61ebcfc06b4cf8c9b0ffcaaee073396eceb4a7f6836a9b9128903c",
+      "notices": [
+        "notices/pdfbox-3.0.8.jar/META-INF_LICENSE",
+        "notices/pdfbox-3.0.8.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "3.0.8",
+          "groupId": "org.apache.pdfbox",
+          "artifactId": "pdfbox"
+        }
+      ],
+      "licensePom": "notices/pdfbox-3.0.8.jar/apache-39.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "pdfbox-io-3.0.8.jar",
+      "sha256": "36a0e04001010b4c764857817412b96339930b19755e728959805cc0352061b2",
+      "notices": [
+        "notices/pdfbox-io-3.0.8.jar/META-INF_LICENSE",
+        "notices/pdfbox-io-3.0.8.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "3.0.8",
+          "groupId": "org.apache.pdfbox",
+          "artifactId": "pdfbox-io"
+        }
+      ],
+      "licensePom": "notices/pdfbox-io-3.0.8.jar/apache-39.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "poi-5.5.1.jar",
+      "sha256": "6c52e876ca75775a11b56e4b36a7541f682827f56406725fcd87560b792ee3d8",
+      "notices": [
+        "notices/poi-5.5.1.jar/META-INF_LICENSE",
+        "notices/poi-5.5.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/poi-5.5.1.jar/poi-5.5.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "poi-ooxml-5.5.1.jar",
+      "sha256": "bd7be2fdfe3fd2c1684fa813351c2798fd636b44f6236e0674500d4f8ff1c2f9",
+      "notices": [
+        "notices/poi-ooxml-5.5.1.jar/META-INF_LICENSE",
+        "notices/poi-ooxml-5.5.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/poi-ooxml-5.5.1.jar/poi-ooxml-5.5.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "poi-ooxml-lite-5.5.1.jar",
+      "sha256": "e6e37adeb6d6ee8b40ec491ad955d934d8f99827ab050f105b18286e59b1d9e7",
+      "notices": [
+        "notices/poi-ooxml-lite-5.5.1.jar/META-INF_LICENSE",
+        "notices/poi-ooxml-lite-5.5.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/poi-ooxml-lite-5.5.1.jar/poi-ooxml-lite-5.5.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "poi-scratchpad-5.5.1.jar",
+      "sha256": "24c3f407eff517432d5cfd5628b6b8a091f94c1dbb7481384599b5a0fbeedeb9",
+      "notices": [
+        "notices/poi-scratchpad-5.5.1.jar/META-INF_LICENSE",
+        "notices/poi-scratchpad-5.5.1.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/poi-scratchpad-5.5.1.jar/poi-scratchpad-5.5.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "profiles-2.55.15.jar",
+      "sha256": "43d35e7d95eada2c82caa5ee0d44490c626c2ee15f5f54c33f3f78044212bc15",
+      "notices": [
+        "notices/profiles-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/profiles-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "profiles",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/profiles-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "protocol-core-2.55.15.jar",
+      "sha256": "8c2e9abc19b176672fa40764635698be2a9d72279c901859eefe5f9231709e8e",
+      "notices": [
+        "notices/protocol-core-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/protocol-core-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "protocol-core",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/protocol-core-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "reactive-streams-1.0.4.jar",
+      "sha256": "f75ca597789b3dac58f61857b9ac2e1034a68fa672db35055a8fb4509e325f28",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "MIT-0",
+          "url": "https://spdx.org/licenses/MIT-0.html"
+        }
+      ],
+      "licensePom": "notices/reactive-streams-1.0.4.jar/reactive-streams-1.0.4.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "regions-2.55.15.jar",
+      "sha256": "4603e315b07c1ee3e99423a153fe409990ea87a17c303a4c3d5507f5d5572d27",
+      "notices": [
+        "notices/regions-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/regions-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "regions",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/regions-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "retries-2.55.15.jar",
+      "sha256": "bb5e67da52cecd873d51cd90fabb3b663f3637bbd9e666b298166a5ace847531",
+      "notices": [
+        "notices/retries-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/retries-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "retries",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/retries-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "retries-spi-2.55.15.jar",
+      "sha256": "5940b01501140eb374f0b3b49ec1ea2c94e584be7684ebd0de7704f0a7573c24",
+      "notices": [
+        "notices/retries-spi-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/retries-spi-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "retries-spi",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/retries-spi-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "s3-2.55.15.jar",
+      "sha256": "26c10093026b3defaf3f53753e2e7b51eb42f416ed0f517be08a3477d86294a9",
+      "notices": [
+        "notices/s3-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/s3-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "s3",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/s3-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "sdk-core-2.55.15.jar",
+      "sha256": "4b3f63d2674a807a5836961d8246a401426c6290440fb8dc5b4ec204f96de1e9",
+      "notices": [
+        "notices/sdk-core-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/sdk-core-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "sdk-core",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/sdk-core-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "slf4j-api-2.0.18.jar",
+      "sha256": "44508fd1576500688c790b190acdd16fec4f8c79a3e0b900afd70503cf055f55",
+      "notices": [
+        "notices/slf4j-api-2.0.18.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "slf4j-api",
+          "groupId": "org.slf4j",
+          "version": "2.0.18"
+        }
+      ],
+      "licensePom": "notices/slf4j-api-2.0.18.jar/slf4j-bom-2.0.18.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "snakeyaml-2.6.jar",
+      "sha256": "c8f7a98e7394adda02f6317249710e4d1b4c7a25aa8c7eace0c2eea52eb8bf85",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "org.yaml",
+          "artifactId": "snakeyaml",
+          "version": "2.6"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-aop-7.0.9.jar",
+      "sha256": "b8c5d6bfcb1f4993f2cc124f7ab7fac40edf5256b9e43c2f7250a733cb5510e9",
+      "notices": [
+        "notices/spring-aop-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-aop-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-aop-7.0.9.jar/spring-aop-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-beans-7.0.9.jar",
+      "sha256": "ff218b827a25c9e8929b0cd56dfb56916cea9d5b669ed97dc7cb262508ff548b",
+      "notices": [
+        "notices/spring-beans-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-beans-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-beans-7.0.9.jar/spring-beans-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-4.1.1.jar",
+      "sha256": "0d92b532b1d4020640e72d78c31af175c23db8e0ddd45b81855b7fdf4c9c70f0",
+      "notices": [
+        "notices/spring-boot-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-4.1.1.jar/spring-boot-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-actuator-4.1.1.jar",
+      "sha256": "2bbb38417af25cfc6f57a9b01a85db9b6ccdcadb9e5d40f6b1b2f54a08f8b798",
+      "notices": [
+        "notices/spring-boot-actuator-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-actuator-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-actuator-4.1.1.jar/spring-boot-actuator-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-actuator-autoconfigure-4.1.1.jar",
+      "sha256": "bedbd4282a0f0c6a08bd5342d3940b50d8a013420d8a536695aedb1421b5e0f5",
+      "notices": [
+        "notices/spring-boot-actuator-autoconfigure-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-actuator-autoconfigure-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-actuator-autoconfigure-4.1.1.jar/spring-boot-actuator-autoconfigure-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-autoconfigure-4.1.1.jar",
+      "sha256": "59228756ddd76cea050f95d86deff334789bc53b6688beaa673b1af2b9794592",
+      "notices": [
+        "notices/spring-boot-autoconfigure-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-autoconfigure-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-autoconfigure-4.1.1.jar/spring-boot-autoconfigure-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-flyway-4.1.1.jar",
+      "sha256": "61db32d08f2b1b04cf006e916575da22ecee0a2e0bb0604aca26c04f7bd4aa0e",
+      "notices": [
+        "notices/spring-boot-flyway-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-flyway-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-flyway-4.1.1.jar/spring-boot-flyway-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-health-4.1.1.jar",
+      "sha256": "f60151e1f014b40761d0644be1cb04f82df7fc3e9b7bf6e946848547eec399e7",
+      "notices": [
+        "notices/spring-boot-health-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-health-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-health-4.1.1.jar/spring-boot-health-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-http-converter-4.1.1.jar",
+      "sha256": "52a167430a918c223b2ccd2eb62aff91a8e43e6daebe5a07caa37b9a04c61cb9",
+      "notices": [
+        "notices/spring-boot-http-converter-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-http-converter-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-http-converter-4.1.1.jar/spring-boot-http-converter-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-jackson-4.1.1.jar",
+      "sha256": "69a9b4d8850a0532a5e44ff7306a03621485b26596e7f9481de7d28e68a2dd42",
+      "notices": [
+        "notices/spring-boot-jackson-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-jackson-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-jackson-4.1.1.jar/spring-boot-jackson-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-jarmode-tools-4.1.1.jar",
+      "sha256": "062a9edf01809f4a2b48bfc2fe392fedd27448a3a57113bef510576673d4397f",
+      "notices": [
+        "notices/spring-boot-jarmode-tools-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-jarmode-tools-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-jdbc-4.1.1.jar",
+      "sha256": "30de56a06ccedb40245fd3a69a5107c7b3c0500447bb982a54a3b5da2859ae2c",
+      "notices": [
+        "notices/spring-boot-jdbc-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-jdbc-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-jdbc-4.1.1.jar/spring-boot-jdbc-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-micrometer-metrics-4.1.1.jar",
+      "sha256": "70dd91dcc319d00998ce5e410b03b841e682aa2f60e4bab159c78ff0ecdb7d0f",
+      "notices": [
+        "notices/spring-boot-micrometer-metrics-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-micrometer-metrics-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-micrometer-metrics-4.1.1.jar/spring-boot-micrometer-metrics-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-micrometer-observation-4.1.1.jar",
+      "sha256": "09ebd9ff7de21d10b1f11c70ca0ea8766a8a727affd19642584bee5a314ea11a",
+      "notices": [
+        "notices/spring-boot-micrometer-observation-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-micrometer-observation-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-micrometer-observation-4.1.1.jar/spring-boot-micrometer-observation-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-persistence-4.1.1.jar",
+      "sha256": "0f78d2556ac3ed75f9eaf3134a1fba94ad1ec3414b52aa279c1f690217e71e3c",
+      "notices": [
+        "notices/spring-boot-persistence-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-persistence-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-persistence-4.1.1.jar/spring-boot-persistence-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-security-4.1.1.jar",
+      "sha256": "c940697be9bc67820d5011b86d58105836b7cae7c8fb5d4e61d635b51b392cbe",
+      "notices": [
+        "notices/spring-boot-security-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-security-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-security-4.1.1.jar/spring-boot-security-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-security-oauth2-client-4.1.1.jar",
+      "sha256": "f194178e5ba4ea7e27b2c1ba172f4f4b9ebcce4abc7780c93b82ad45d0a2ba38",
+      "notices": [
+        "notices/spring-boot-security-oauth2-client-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-security-oauth2-client-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-security-oauth2-client-4.1.1.jar/spring-boot-security-oauth2-client-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-servlet-4.1.1.jar",
+      "sha256": "4dcb156e311a4c1ad5f1ed7eabd94a78ea74510b05c429a4fcfdcf8beb9d5882",
+      "notices": [
+        "notices/spring-boot-servlet-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-servlet-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-servlet-4.1.1.jar/spring-boot-servlet-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-session-4.1.1.jar",
+      "sha256": "2bb4ac8c9af285b1211b1dc40b5defb6088712aa5a8b03cc977d3030b62bdae7",
+      "notices": [
+        "notices/spring-boot-session-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-session-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-session-4.1.1.jar/spring-boot-session-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-session-jdbc-4.1.1.jar",
+      "sha256": "cac9f7402eecfd0ef282d6f358a514266e543292e242fbaf3bacab5762b4873a",
+      "notices": [
+        "notices/spring-boot-session-jdbc-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-session-jdbc-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-session-jdbc-4.1.1.jar/spring-boot-session-jdbc-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-sql-4.1.1.jar",
+      "sha256": "fa4f6ddded1bb3bbc496897686336d8433e34f1f22daa886872be2aa184def23",
+      "notices": [
+        "notices/spring-boot-sql-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-sql-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-sql-4.1.1.jar/spring-boot-sql-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-tomcat-4.1.1.jar",
+      "sha256": "17f65629e4eb3c979c0572b69b57d630bb12e64869e9d7520adddaa6734256b6",
+      "notices": [
+        "notices/spring-boot-tomcat-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-tomcat-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-tomcat-4.1.1.jar/spring-boot-tomcat-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-transaction-4.1.1.jar",
+      "sha256": "e7f2fad4fe65bf6aaf1b1a538a68a1cf69988adb558f4a0fc0992a8be4fddf64",
+      "notices": [
+        "notices/spring-boot-transaction-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-transaction-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-transaction-4.1.1.jar/spring-boot-transaction-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-validation-4.1.1.jar",
+      "sha256": "c2546a81b6b7a39f51d889c99047f24567e4b28d1717fb53a65e9327cfc436f1",
+      "notices": [
+        "notices/spring-boot-validation-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-validation-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-validation-4.1.1.jar/spring-boot-validation-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-web-server-4.1.1.jar",
+      "sha256": "6912fb1fdf7f657a61ac050760fa835fb1e7496399291697e2901f82887a4fee",
+      "notices": [
+        "notices/spring-boot-web-server-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-web-server-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-web-server-4.1.1.jar/spring-boot-web-server-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-boot-webmvc-4.1.1.jar",
+      "sha256": "9f08c1fb938c45a8693fec5f3065be3aca203948a7ab4d56b06444986f75a6b2",
+      "notices": [
+        "notices/spring-boot-webmvc-4.1.1.jar/META-INF_LICENSE.txt",
+        "notices/spring-boot-webmvc-4.1.1.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-boot-webmvc-4.1.1.jar/spring-boot-webmvc-4.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-context-7.0.9.jar",
+      "sha256": "7552a2fcfa30cea53eb14d7a65a7a8e1b1dd82e832a7164fb7e6fb105f438858",
+      "notices": [
+        "notices/spring-context-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-context-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-context-7.0.9.jar/spring-context-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-core-7.0.9.jar",
+      "sha256": "5195f4722699b39878d99a832549fe65df2890b159d063b88fff31b1ca65ae36",
+      "notices": [
+        "notices/spring-core-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-core-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-core-7.0.9.jar/spring-core-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-expression-7.0.9.jar",
+      "sha256": "046434c40f43819729b9b1db0e6c659dfa68184c1c2c2efa5f7b3a5b27c4e2e2",
+      "notices": [
+        "notices/spring-expression-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-expression-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-expression-7.0.9.jar/spring-expression-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-jdbc-7.0.9.jar",
+      "sha256": "ca0d9af1c5721eef8cac1f94c8b9d27a753248bc33c86e3472bd3d1dbd78f450",
+      "notices": [
+        "notices/spring-jdbc-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-jdbc-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-jdbc-7.0.9.jar/spring-jdbc-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-security-config-7.1.1.jar",
+      "sha256": "1f947c853f14cab76563464ee22e72f6672f3913db52647d2f5d1df5f2b1e5a5",
+      "notices": [
+        "notices/spring-security-config-7.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-security-config-7.1.1.jar/spring-security-config-7.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-security-core-7.1.1.jar",
+      "sha256": "98a5011baa78df36fb184e6ce0e8e086ca9a64fcdd8f161c0a96475a3a0907bd",
+      "notices": [
+        "notices/spring-security-core-7.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-security-core-7.1.1.jar/spring-security-core-7.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-security-crypto-7.1.1.jar",
+      "sha256": "6e8bb2337faccabd30626f917ed1d2bfa9dde982229b6b373b644d1a01635403",
+      "notices": [
+        "notices/spring-security-crypto-7.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-security-crypto-7.1.1.jar/spring-security-crypto-7.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-security-oauth2-client-7.1.1.jar",
+      "sha256": "d871b3571201c69e0142cca3a61fbcca4fd4ec9c0dedb21fdd4fe4a77ff9991d",
+      "notices": [
+        "notices/spring-security-oauth2-client-7.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-security-oauth2-client-7.1.1.jar/spring-security-oauth2-client-7.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-security-oauth2-core-7.1.1.jar",
+      "sha256": "29140d71b37cf1246bf16e33619e88e7baaa1c66bf5574e3c3e9a9f225f0ef6e",
+      "notices": [
+        "notices/spring-security-oauth2-core-7.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-security-oauth2-core-7.1.1.jar/spring-security-oauth2-core-7.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-security-oauth2-jose-7.1.1.jar",
+      "sha256": "e07d47cac04de4f01be6a6c3f8be249472444b24fd4fad8ff030b45bfe6c5b9c",
+      "notices": [
+        "notices/spring-security-oauth2-jose-7.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-security-oauth2-jose-7.1.1.jar/spring-security-oauth2-jose-7.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-security-web-7.1.1.jar",
+      "sha256": "dece134a2332c976a2c94ecf13f816c64e8ea7f2139795485afe655fba0408f3",
+      "notices": [
+        "notices/spring-security-web-7.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-security-web-7.1.1.jar/spring-security-web-7.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-session-core-4.1.1.jar",
+      "sha256": "01b836bfcc5b64f7039c3430980878112a10db5066eda4274a1d3eb874e49733",
+      "notices": [
+        "notices/spring-session-core-4.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Broadcom Foundation License",
+          "url": null
+        }
+      ],
+      "licensePom": "notices/spring-session-core-4.1.1.jar/spring-session-core-4.1.1.pom",
+      "metadataReviewRequired": true,
+      "reviewReason": "POM label differs from bundled Apache-2.0 LICENSE; review upstream metadata before public release."
+    },
+    {
+      "archive": "spring-session-jdbc-4.1.1.jar",
+      "sha256": "669e4388684949edb0c5aef0a7f4e15af86d6c87ffb90df3145f073746870529",
+      "notices": [
+        "notices/spring-session-jdbc-4.1.1.jar/META-INF_LICENSE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Broadcom Foundation License",
+          "url": null
+        }
+      ],
+      "licensePom": "notices/spring-session-jdbc-4.1.1.jar/spring-session-jdbc-4.1.1.pom",
+      "metadataReviewRequired": true,
+      "reviewReason": "POM label differs from bundled Apache-2.0 LICENSE; review upstream metadata before public release."
+    },
+    {
+      "archive": "spring-tx-7.0.9.jar",
+      "sha256": "bfb15da6e096e2c0752e9db9987d2415bf0da1d744efc988535c10c6b6c2eedd",
+      "notices": [
+        "notices/spring-tx-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-tx-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-tx-7.0.9.jar/spring-tx-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-web-7.0.9.jar",
+      "sha256": "941ced476427bde2533872f293da535fd0258de3f3a650a7f1bfe01ed2927302",
+      "notices": [
+        "notices/spring-web-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-web-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-web-7.0.9.jar/spring-web-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "spring-webmvc-7.0.9.jar",
+      "sha256": "8f114c1461692c5e534e82b27de23b7fb23370db8dee7ce0c92d5106906c9555",
+      "notices": [
+        "notices/spring-webmvc-7.0.9.jar/META-INF_license.txt",
+        "notices/spring-webmvc-7.0.9.jar/META-INF_notice.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "licensePom": "notices/spring-webmvc-7.0.9.jar/spring-webmvc-7.0.9.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "springdoc-openapi-starter-common-3.1.1.jar",
+      "sha256": "8765460695778bc383f12d9f96d62195ec8ddaef64277854891e9ff0f76e9b97",
+      "notices": [
+        "notices/springdoc-openapi-starter-common-3.1.1.jar/META-INF_COPYRIGHT",
+        "notices/springdoc-openapi-starter-common-3.1.1.jar/META-INF_LICENSE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "springdoc-openapi-starter-common",
+          "groupId": "org.springdoc",
+          "version": "3.1.1"
+        }
+      ],
+      "licensePom": "notices/springdoc-openapi-starter-common-3.1.1.jar/springdoc-openapi-3.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "springdoc-openapi-starter-webmvc-api-3.1.1.jar",
+      "sha256": "3b9aa208f93c3e6ff93ae505ea9b8467d00943ca9f6f0041ee0de8008d079a2d",
+      "notices": [
+        "notices/springdoc-openapi-starter-webmvc-api-3.1.1.jar/META-INF_COPYRIGHT",
+        "notices/springdoc-openapi-starter-webmvc-api-3.1.1.jar/META-INF_LICENSE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "springdoc-openapi-starter-webmvc-api",
+          "groupId": "org.springdoc",
+          "version": "3.1.1"
+        }
+      ],
+      "licensePom": "notices/springdoc-openapi-starter-webmvc-api-3.1.1.jar/springdoc-openapi-3.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "springdoc-openapi-starter-webmvc-ui-3.1.1.jar",
+      "sha256": "aba2b0885cfa2c3c0df6ba4cbafd877101edaa85c7bc10c430b010a7c726836b",
+      "notices": [
+        "notices/springdoc-openapi-starter-webmvc-ui-3.1.1.jar/META-INF_COPYRIGHT",
+        "notices/springdoc-openapi-starter-webmvc-ui-3.1.1.jar/META-INF_LICENSE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "springdoc-openapi-starter-webmvc-ui",
+          "groupId": "org.springdoc",
+          "version": "3.1.1"
+        }
+      ],
+      "licensePom": "notices/springdoc-openapi-starter-webmvc-ui-3.1.1.jar/springdoc-openapi-3.1.1.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "swagger-annotations-jakarta-2.2.55.jar",
+      "sha256": "d464521aac0e9ae2cfead9d2f56e9e8c110ef4b15ad9c046408a087a4c58952b",
+      "notices": [
+        "notices/swagger-annotations-jakarta-2.2.55.jar/META-INF_LICENSE",
+        "notices/swagger-annotations-jakarta-2.2.55.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "io.swagger.core.v3",
+          "artifactId": "swagger-annotations-jakarta",
+          "version": "2.2.55"
+        }
+      ],
+      "licensePom": "notices/swagger-annotations-jakarta-2.2.55.jar/swagger-project-jakarta-2.2.55.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "swagger-core-jakarta-2.2.55.jar",
+      "sha256": "3d72786a7133dbf8569dda19549e0ef3e0d68d01d3b4dd221a96eb1b29263d5f",
+      "notices": [
+        "notices/swagger-core-jakarta-2.2.55.jar/META-INF_LICENSE",
+        "notices/swagger-core-jakarta-2.2.55.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "io.swagger.core.v3",
+          "artifactId": "swagger-core-jakarta",
+          "version": "2.2.55"
+        }
+      ],
+      "licensePom": "notices/swagger-core-jakarta-2.2.55.jar/swagger-project-jakarta-2.2.55.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "swagger-models-jakarta-2.2.55.jar",
+      "sha256": "f83577d4090301a49342dd73708ace743ea46fe382e922a9e892368c45cc6a8d",
+      "notices": [
+        "notices/swagger-models-jakarta-2.2.55.jar/META-INF_LICENSE",
+        "notices/swagger-models-jakarta-2.2.55.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+        }
+      ],
+      "coordinates": [
+        {
+          "groupId": "io.swagger.core.v3",
+          "artifactId": "swagger-models-jakarta",
+          "version": "2.2.55"
+        }
+      ],
+      "licensePom": "notices/swagger-models-jakarta-2.2.55.jar/swagger-project-jakarta-2.2.55.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "swagger-ui-5.32.14.jar",
+      "sha256": "d17ca6b09c60518574c14d4a40318dc58a11ea92a962e94f30e5a286e1efa4a6",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "Apache-2.0",
+          "url": null
+        }
+      ],
+      "coordinates": [
+        {
+          "version": "5.32.14",
+          "groupId": "org.webjars",
+          "artifactId": "swagger-ui"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "third-party-jackson-core-2.55.15.jar",
+      "sha256": "bb207c70ccbd65cb6b86f8c6482b86cbdc6136655056fff09e9fd9977715515b",
+      "notices": [
+        "notices/third-party-jackson-core-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/third-party-jackson-core-2.55.15.jar/META-INF_NOTICE.txt",
+        "notices/third-party-jackson-core-2.55.15.jar/META-INF_LICENSE",
+        "notices/third-party-jackson-core-2.55.15.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "licensePom": "notices/third-party-jackson-core-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "tomcat-embed-core-11.0.24.jar",
+      "sha256": "e7b966dcaac8c5ffa4f10e44031ebf5b71f2123560c08ac8b7120028615aea08",
+      "notices": [
+        "notices/tomcat-embed-core-11.0.24.jar/META-INF_LICENSE",
+        "notices/tomcat-embed-core-11.0.24.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/tomcat-embed-core-11.0.24.jar/tomcat-embed-core-11.0.24.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "tomcat-embed-el-11.0.24.jar",
+      "sha256": "ad0546f12dace008aacce18ba13222137760b310ca719e173d3e13021b9af6c6",
+      "notices": [
+        "notices/tomcat-embed-el-11.0.24.jar/META-INF_LICENSE",
+        "notices/tomcat-embed-el-11.0.24.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/tomcat-embed-el-11.0.24.jar/tomcat-embed-el-11.0.24.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "tomcat-embed-websocket-11.0.24.jar",
+      "sha256": "825160101f0da4a10e19b5730c2ae2f99f8c2c7a7211ac05562726c5e97ab91e",
+      "notices": [
+        "notices/tomcat-embed-websocket-11.0.24.jar/META-INF_LICENSE",
+        "notices/tomcat-embed-websocket-11.0.24.jar/META-INF_NOTICE"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "licensePom": "notices/tomcat-embed-websocket-11.0.24.jar/tomcat-embed-websocket-11.0.24.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "url-connection-client-2.55.15.jar",
+      "sha256": "3406db5e8d316a1fcc6e8f5bc40ff7266ab4a4f522262acd4fd5a4a1abf6445f",
+      "notices": [
+        "notices/url-connection-client-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/url-connection-client-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "url-connection-client",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/url-connection-client-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "utils-2.55.15.jar",
+      "sha256": "62fe92dde33be527acbbeca2060d81c52474e96673c7c1140ce386050e156708",
+      "notices": [
+        "notices/utils-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/utils-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "utils",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/utils-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "utils-lite-2.55.15.jar",
+      "sha256": "dc8fa76b291c2a8ff44fe6acc532ddea056a151a9964e18c198b80406fa4abb4",
+      "notices": [
+        "notices/utils-lite-2.55.15.jar/META-INF_LICENSE.txt",
+        "notices/utils-lite-2.55.15.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://aws.amazon.com/apache2.0"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "utils-lite",
+          "groupId": "software.amazon.awssdk",
+          "version": "2.55.15"
+        }
+      ],
+      "licensePom": "notices/utils-lite-2.55.15.jar/aws-sdk-java-pom-2.55.15.pom",
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "webjars-locator-lite-1.1.4.jar",
+      "sha256": "9f03705a0cb6adb8ef54c881f24c9433b83b88d4af2da12db97d8c5148521ded",
+      "notices": [],
+      "declaredLicenses": [
+        {
+          "name": "MIT",
+          "url": "https://github.com/webjars/webjars-locator-lite/blob/main/LICENSE.md"
+        }
+      ],
+      "coordinates": [
+        {
+          "artifactId": "webjars-locator-lite",
+          "groupId": "org.webjars",
+          "version": "1.1.4"
+        }
+      ],
+      "metadataReviewRequired": false
+    },
+    {
+      "archive": "xmlbeans-5.3.0.jar",
+      "sha256": "6cc69da3b4d35b83c5e477cd4daba204e44109833e34af2b9a8a2c8788289917",
+      "notices": [
+        "notices/xmlbeans-5.3.0.jar/META-INF_LICENSE.txt",
+        "notices/xmlbeans-5.3.0.jar/META-INF_NOTICE.txt"
+      ],
+      "declaredLicenses": [],
+      "metadataReviewRequired": false
+    }
+  ]
+}

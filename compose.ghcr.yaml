@@ -1,0 +1,20 @@
+# 使用 GHCR 预构建镜像部署，无需本地编译 Java、Node.js 或下载 OCR 模型。
+# 用法：
+#   bash deploy.sh --ghcr
+# 或手动执行：
+#   docker compose -f compose.yaml -f compose.ghcr.yaml pull
+#   docker compose -f compose.yaml -f compose.ghcr.yaml up -d --no-build --wait
+
+services:
+  init:
+    image: ghcr.io/rscheckel1620/contract-compare-api:${IMAGE_TAG:-0.1.0}
+  api:
+    image: ghcr.io/rscheckel1620/contract-compare-api:${IMAGE_TAG:-0.1.0}
+  worker:
+    image: ghcr.io/rscheckel1620/contract-compare-api:${IMAGE_TAG:-0.1.0}
+  gateway:
+    image: ghcr.io/rscheckel1620/contract-compare-web:${IMAGE_TAG:-0.1.0}
+  ocr:
+    image: ghcr.io/rscheckel1620/contract-compare-ocr:${IMAGE_TAG:-0.1.0}
+  ocr-gateway:
+    image: ghcr.io/rscheckel1620/contract-compare-ocr-gateway:${IMAGE_TAG:-0.1.0}
